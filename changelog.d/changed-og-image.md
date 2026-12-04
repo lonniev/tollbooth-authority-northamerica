@@ -1,0 +1,1 @@
+- A 1200×630 social-preview image, `assets/og-image.png`: a globe, a world map, a cash box and a ledger beside a coffee cup, under the headline "The same wholesale, closer to home." Upload it by hand in repo Settings → Social preview.
