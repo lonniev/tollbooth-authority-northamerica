@@ -1,0 +1,1 @@
+- Official MCP Registry namespace migrates from `io.github.lonniev/*` to `com.tollbooth-dpyc/*`.
